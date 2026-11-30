@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevin Obillo | IT &amp; Systems Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== SIDEBAR NAV (stays on the left while you scroll) ===== -->
+  <aside class="sidebar">
+    <a href="#kevin" class="brand">kevin-obillo <span>v2027.0</span></a>
+    <p class="brand-sub">IT &amp; Systems Portfolio</p>
+
+    <h4>Introduction</h4>
+    <a href="#kevin" class="ep"><span class="get">GET</span>/kevin</a>
+
+    <h4>Resources</h4>
+    <a href="#skills" class="ep"><span class="get">GET</span>/skills</a>
+    <a href="#experience" class="ep"><span class="get">GET</span>/experience</a>
+    <a href="#projects" class="ep"><span class="get">GET</span>/projects</a>
+    <a href="#project-1" class="ep sub"><span class="get">GET</span>/projects/1</a>
+    <a href="#project-2" class="ep sub"><span class="get">GET</span>/projects/2</a>
+    <a href="#project-3" class="ep sub"><span class="get">GET</span>/projects/3</a>
+    <a href="#project-4" class="ep sub"><span class="get">GET</span>/projects/4</a>
+
+    <h4>Actions</h4>
+    <a href="#contact" class="ep"><span class="post">POST</span>/contact</a>
+
+    <div class="status"><span class="dot"></span> open_to_work: true</div>
+  </aside>
+
+  <main>
+
+    <!-- ===================== GET /kevin (ABOUT) ===================== -->
+    <section id="kevin" class="endpoint">
+      <div class="doc">
+        <p class="label">About</p>
+        <h1>Hi, I'm Kevin Obillo.</h1>
+        <p class="lead">Computer Systems Technology student at Saskatchewan Polytechnic, focused on IT and networking, with 7 years of experience working with hospital systems in Saskatoon. I'm also open to software development roles, front end or back end.</p>
+        <div class="url"><span class="get">GET</span> /kevin</div>
+
+        <p>When a friend's desktop computer stops working, a laptop needs upgrades, a console overheats, or someone needs help picking parts for a new setup, I'm usually the one they call.</p>
+
+        <p>It started when I was a kid. I was always curious about computers and wanted to know what was inside the case and how everything worked together. At 15, I built my first PC. I still have it today, though after years of upgrades there isn't much of the original left. Over the years, I've built around nine custom desktop computers for friends, and during COVID, when everyone was stuck at home and wanted a better setup, it turned into a small side business. Going from a pile of parts to a machine that boots up the first time still feels rewarding.</p>
+
+        <p>Building computers made me want to understand the rest of the picture too: what happens behind the screen when you click a button, and how data gets where it needs to go. That's what brought me to the Computer Systems Technology program at Saskatchewan Polytechnic, where I'm graduating in June 2027.</p>
+
+        <p>Alongside school, I work in healthcare administration with the Saskatchewan Health Authority. That job has taught me how much people depend on systems that just work, especially under pressure. Many of the patients I help place have travelled hundreds of kilometres for care, and reliable technology is part of what gets them there.</p>
+
+        <p>I care about building and supporting systems that are reliable, practical, and easy for the next person to work with. Like my first PC, I want to keep upgrading my skills over time. My goal is to start my career in IT and networking, supporting the systems that keep everything else running.</p>
+
+        <table class="fields">
+          <tr><td>focus</td><td>IT, networking &amp; system administration</td></tr>
+          <tr><td>also_open_to</td><td>Software development (front end or back end)</td></tr>
+          <tr><td>location</td><td>Saskatoon, Saskatchewan</td></tr>
+          <tr><td>available</td><td>June 2027 (graduation)</td></tr>
+        </table>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/kevin</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>{
+  <span class="k">"name"</span>: <span class="s">"Kevin Obillo"</span>,
+  <span class="k">"program"</span>: <span class="s">"Computer Systems Technology"</span>,
+  <span class="k">"school"</span>: <span class="s">"Saskatchewan Polytechnic"</span>,
+  <span class="k">"graduation"</span>: <span class="s">"2027-06"</span>,
+  <span class="k">"focus"</span>: [<span class="s">"IT"</span>, <span class="s">"networking"</span>],
+  <span class="k">"also_open_to"</span>: <span class="s">"software development"</span>,
+  <span class="k">"hospital_years"</span>: <span class="n">7</span>,
+  <span class="k">"pcs_built"</span>: <span class="n">9</span>,
+  <span class="k">"open_to_work"</span>: <span class="n">true</span>
+}</pre>
+        <!-- Optional: add a photo here -> <img src="images/kevin.jpg" class="photo" alt="Kevin Obillo"> -->
+      </div>
+    </section>
+
+    <!-- ===================== GET /skills ===================== -->
+    <section id="skills" class="endpoint">
+      <div class="doc">
+        <p class="label">Skills</p>
+        <h2>Skills</h2>
+        <p>My technical skills come from hands-on labs and team projects at Saskatchewan Polytechnic. My professional skills come from seven years of front-line work in Saskatoon hospitals.</p>
+        <div class="url"><span class="get">GET</span> /skills</div>
+
+        <h3>Technical Skills</h3>
+        <div class="skill-group">
+          <h3>System Administration</h3>
+          <ul>
+            <li>Configured Windows Server roles in lab environments, including AD DS, WSUS, RDS, and VPN; created Organizational Units, user accounts, and Group Policies for a test domain.</li>
+            <li>Performed an AD DS domain migration and Credential Guard hardening in Server Administration labs.</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Hardware &amp; Networking</h3>
+          <ul>
+            <li>Applied CompTIA troubleshooting methodology to diagnose storage, CPU, and component faults; built a desktop PC from components and installed Windows 11.</li>
+            <li>Completed CompTIA Network+ CertMaster coursework covering TCP/IP, subnetting, the OSI model, and network troubleshooting.</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Programming &amp; Databases</h3>
+          <ul>
+            <li>Built an order management web app in a team using Node.js/Express and MySQL, with JWT login and file uploads.</li>
+            <li>Wrote SQL queries through JDBC with PreparedStatement to prevent SQL injection.</li>
+            <li>Version-controlled team projects with Git, using branches and pull requests and resolving merge conflicts on a 9-person team.</li>
+          </ul>
+        </div>
+
+        <h3>Professional Skills</h3>
+        <div class="skill-group">
+          <h3>Technical Support &amp; Customer Service</h3>
+          <ul>
+            <li>Resolve system and workflow issues on the spot for physicians, nurses, and staff in a hospital setting since 2019, escalating to the right team when needed.</li>
+            <li>Serve as a point of contact for departments across Royal University Hospital, Jim Pattison Children's Hospital, St. Paul's, and City Hospital.</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Accuracy Under Pressure &amp; Privacy</h3>
+          <ul>
+            <li>Update real-time bed allocation data with high accuracy across 10+ inpatient units in a deadline-driven acute care environment.</li>
+            <li>Access confidential patient information daily, following HIPA and SHA privacy policies.</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Communication &amp; Teamwork</h3>
+          <ul>
+            <li>Trained 5 new staff across two roles on bed allocation, order entry, and unit workflows.</li>
+            <li>Collaborated with a Nursing Program sponsor to gather requirements for a clinical assessment web app.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/skills</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>{
+  <span class="k">"sysadmin"</span>: [<span class="s">"Windows Server"</span>, <span class="s">"AD DS"</span>,
+               <span class="s">"Group Policy"</span>, <span class="s">"WSUS"</span>,
+               <span class="s">"RDS"</span>, <span class="s">"VPN"</span>],
+  <span class="k">"networking"</span>: [<span class="s">"TCP/IP"</span>, <span class="s">"subnetting"</span>,
+                 <span class="s">"OSI model"</span>],
+  <span class="k">"hardware"</span>: [<span class="s">"PC builds"</span>, <span class="s">"troubleshooting"</span>],
+  <span class="k">"dev"</span>: [<span class="s">"Java"</span>, <span class="s">"SQL"</span>, <span class="s">"Node.js"</span>,
+          <span class="s">"Express"</span>, <span class="s">"Next.js"</span>],
+  <span class="k">"tools"</span>: [<span class="s">"Git"</span>, <span class="s">"GitHub"</span>],
+  <span class="k">"staff_trained"</span>: <span class="n">5</span>
+}</pre>
+      </div>
+    </section>
+
+    <!-- ===================== GET /experience ===================== -->
+    <section id="experience" class="endpoint">
+      <div class="doc">
+        <p class="label">Experience</p>
+        <h2>Work Experience &amp; Education</h2>
+        <p>Before I studied IT, I spent years relying on the systems I now want to support. In a hospital, a system problem is never just a technical issue: inaccurate information can delay patient care.</p>
+        <div class="url"><span class="get">GET</span> /experience</div>
+
+        <div class="job">
+          <div class="job-head"><h3>System Flow Clerk</h3><span class="date">May 2022 – Present</span></div>
+          <p class="org">Saskatchewan Health Authority (SHA), Saskatoon</p>
+          <ul>
+            <li>Coordinate real-time bed allocation and patient flow across 10+ inpatient units, troubleshooting discrepancies as they arise.</li>
+            <li>Serve as a point of contact between physicians, nurses, and departments, resolving system and workflow issues quickly and professionally.</li>
+            <li>Track, update, and report critical patient flow data, maintaining data integrity across multiple systems.</li>
+            <li>Trained 2 new System Flow clerks on bed allocation, urgent call handling, and patient admission.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-head"><h3>Unit Assistant, Emergency Department</h3><span class="date">Aug 2019 – Present</span></div>
+          <p class="org">Saskatchewan Health Authority (SHA), Saskatoon</p>
+          <ul>
+            <li>Support administrative workflows and patient data management across interdepartmental systems.</li>
+            <li>Handle scheduling, lab orders, and interdepartmental communication, often resolving process or system issues on the spot.</li>
+            <li>Trained 3 new Emergency Department unit assistants on order entry and unit workflows.</li>
+          </ul>
+        </div>
+
+        <h3>Education</h3>
+        <table class="fields">
+          <tr><td>2025 – 2027</td><td><strong>Computer Systems Technology Diploma</strong>, Saskatchewan Polytechnic (expected June 2027). Server Administration, Data Communications &amp; Networking, Computer Hardware, Database Systems, Systems Analysis &amp; Design, Internet Programming.</td></tr>
+          <tr><td>2018 – 2019</td><td><strong>Medical Administrative Assistant Diploma</strong>, McKay Career Training. Medical terminology, health records management, and patient confidentiality.</td></tr>
+        </table>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/experience</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>[
+  {
+    <span class="k">"title"</span>: <span class="s">"System Flow Clerk"</span>,
+    <span class="k">"org"</span>: <span class="s">"SHA"</span>,
+    <span class="k">"units_supported"</span>: <span class="s">"10+"</span>,
+    <span class="k">"since"</span>: <span class="s">"2022-05"</span>
+  },
+  {
+    <span class="k">"title"</span>: <span class="s">"Unit Assistant, ED"</span>,
+    <span class="k">"org"</span>: <span class="s">"SHA"</span>,
+    <span class="k">"since"</span>: <span class="s">"2019-08"</span>
+  },
+  {
+    <span class="k">"title"</span>: <span class="s">"CST Diploma"</span>,
+    <span class="k">"org"</span>: <span class="s">"Saskatchewan Polytechnic"</span>,
+    <span class="k">"until"</span>: <span class="s">"2027-06"</span>
+  }
+]</pre>
+      </div>
+    </section>
+
+    <!-- ===================== GET /projects (OVERVIEW) ===================== -->
+    <section id="projects" class="endpoint">
+      <div class="doc">
+        <p class="label">Projects</p>
+        <h2>Projects</h2>
+        <p>Four projects that show how I set up and secure systems, work with data, and build software on a team. Select one for details.</p>
+        <div class="url"><span class="get">GET</span> /projects</div>
+
+        <a href="#project-1" class="project-link">
+          <span class="id">1</span>
+          <div><b>Windows Server Lab Domain</b><span>Server Administration labs · AD DS, Group Policy, WSUS, VPN</span></div>
+        </a>
+        <a href="#project-2" class="project-link">
+          <span class="id">2</span>
+          <div><b>Clinical Assessment Web App</b><span>Capstone for a real client · Next.js, Supabase</span></div>
+        </a>
+        <a href="#project-3" class="project-link">
+          <span class="id">3</span>
+          <div><b>Bakery Order Hub</b><span>Full-stack team project · Node.js, Express, MySQL</span></div>
+        </a>
+        <a href="#project-4" class="project-link">
+          <span class="id">4</span>
+          <div><b>HabitTracker Android App</b><span>Solo mobile app · Java, SQLite, GPS</span></div>
+        </a>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/projects</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>[
+  { <span class="k">"id"</span>: <span class="n">1</span>, <span class="k">"name"</span>: <span class="s">"Windows Server Lab"</span> },
+  { <span class="k">"id"</span>: <span class="n">2</span>, <span class="k">"name"</span>: <span class="s">"Clinical Assessment App"</span> },
+  { <span class="k">"id"</span>: <span class="n">3</span>, <span class="k">"name"</span>: <span class="s">"Bakery Order Hub"</span> },
+  { <span class="k">"id"</span>: <span class="n">4</span>, <span class="k">"name"</span>: <span class="s">"HabitTracker"</span> }
+]</pre>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT 1: SERVER LAB ===================== -->
+    <section id="project-1" class="endpoint">
+      <div class="doc">
+        <p class="label">Project 1</p>
+        <h2>Windows Server Lab Domain</h2>
+        <div class="url"><span class="get">GET</span> /projects/1</div>
+
+        <h3>What it is</h3>
+        <p>A test Windows Server domain I built and managed across my Server Administration labs at Saskatchewan Polytechnic, set up the way a small organization's IT environment would be.</p>
+
+        <h3>Process</h3>
+        <ul>
+          <li>Installed and configured Windows Server roles, including AD DS, WSUS, RDS, and VPN.</li>
+          <li>Created Organizational Units, user accounts, and Group Policies to manage users and computers in the domain.</li>
+          <li>Migrated an AD DS domain and hardened servers with Credential Guard.</li>
+          
+        </ul>
+
+        <h3>Results &amp; Impact</h3>
+        <p>This lab gave me hands-on experience with the on-premises tools many organizations still run, and a starting point for cloud tools like Microsoft Entra ID and Intune.
+
+        <h3>Evidence</h3>
+        <div class="evidence">
+          <img src="images/Labs.png" alt="Windows Server lab environment with Active Directory and Group Policy" class="full">
+        </div>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/projects/1</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>{
+  <span class="k">"id"</span>: <span class="n">1</span>,
+  <span class="k">"type"</span>: <span class="s">"Lab environment"</span>,
+  <span class="k">"course"</span>: <span class="s">"Server Administration"</span>,
+  <span class="k">"roles"</span>: [<span class="s">"AD DS"</span>, <span class="s">"WSUS"</span>, <span class="s">"RDS"</span>, <span class="s">"VPN"</span>],
+  <span class="k">"tasks"</span>: [<span class="s">"OUs"</span>, <span class="s">"user accounts"</span>,
+            <span class="s">"Group Policy"</span>, <span class="s">"domain migration"</span>,
+            <span class="s">"Credential Guard"</span>],
+  <span class="k">"status"</span>: <span class="s">"complete"</span>
+}</pre>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT 2: CAPSTONE ===================== -->
+    <section id="project-2" class="endpoint">
+      <div class="doc">
+        <p class="label">Project 2</p>
+        <h2>Clinical Assessment Web App</h2>
+        <div class="url"><span class="get">GET</span> /projects/2</div>
+
+        <h3>What it is</h3>
+        <p>My capstone project: a web app for the Saskatchewan Polytechnic School of Nursing that instructors use to evaluate students in Nursing, EMT, RPN, LPN, and Health Sciences programs during clinical assessments.</p>
+
+        <h3>Process</h3>
+        <ul>
+          <li>Partnered with a School of Nursing sponsor on a 9-person team, using user stories and planned releases.</li>
+          <li>Co-wrote the requirements document with our nursing sponsor, turning clinical needs into clear, page-by-page requirements.</li>
+          <li>Built the instructor session-creation feature for Release 1.</li>
+          <li>Built class roster management for Release 2.</li>
+          <li>Adapted when our plan changed mid-release: we had designed instructor accounts around Supabase authentication, but Release 1 didn't require logins, so we reworked the database to use a simple instructors table and kept the feature on schedule.</li>
+        </ul>
+
+        <h3>Results &amp; Impact</h3>
+        <p>Release 1 is complete: instructors can create assessment sessions from templates, and students can join and fill out the assessment form. My healthcare background helped me understand what clinical instructors actually need. Working with a real client taught me that requirements change, and that asking clear questions early and writing down every decision saves the whole team from rebuilding later.</p>
+        <p>Release 2 is complete: instructors can now manage their class, and now can add new students by hand or using XML file to their class.</p>
+
+        <h3>Evidence</h3>
+        <div class="evidence">
+          <img src="images/CreatingSession.png" alt="Instructor creating an assessment session from a template">
+          <img src="images/classes.png" alt="Class roster management page">
+        </div>
+        <p class="private-note">Source code is private (school project). Available on request.</p>
+      </div>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/projects/2</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>{
+  <span class="k">"id"</span>: <span class="n">2</span>,
+  <span class="k">"type"</span>: <span class="s">"Capstone (real client)"</span>,
+  <span class="k">"client"</span>: <span class="s">"School of Nursing"</span>,
+  <span class="k">"team_size"</span>: <span class="n">9</span>,
+  <span class="k">"stack"</span>: [<span class="s">"Next.js"</span>, <span class="s">"Supabase"</span>,
+            <span class="s">"PostgreSQL"</span>, <span class="s">"Ant Design"</span>],
+  <span class="k">"my_role"</span>: [<span class="s">"requirements"</span>,
+              <span class="s">"session creation"</span>,
+              <span class="s">"class rosters"</span>],
+  <span class="k">"status"</span>: <span class="s">"in development"</span>
+}</pre>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT 3: BAKERY ===================== -->
+    <section id="project-3" class="endpoint">
+      <div class="doc">
+        <p class="label">Project 3</p>
+        <h2>Bakery Order Hub</h2>
+        <div class="url"><span class="get">GET</span> /projects/3</div>
+
+        <h3>What it is</h3>
+        <p>A full-stack order management web app for a bakery and coffee shop, built as a team for my Internet Programming midterm.</p>
+
+        <h3>Process</h3>
+        <ul>
+          <li>Built the <code>/showcase</code> photo gallery page with secure file uploads using Multer.</li>
+          <li>Worked on an Express and MySQL backend using TypeORM, protected by JWT login and server-side input validation.</li>
+          <li>Resolved merge conflicts when my gallery routes overlapped with a teammate's, by coordinating route names and testing the full app after each merge.</li>
+        </ul>
+
+        <h3>Results &amp; Impact</h3>
+        <p>The showcase page lets logged-in users upload photos of the bakery's products and displays them in a gallery for customers to browse. Building it taught me that you can never trust what a user sends to a server: uploads and form input have to be checked on the backend, not just in the browser. That mindset carries straight into IT, where protecting systems from bad input and unauthorized access is part of the job.</p>
+
+                <h3>Evidence</h3>
+        <div class="evidence">
+          <img src="images/LoggedOutSample.jpg" alt="Showcase gallery as seen by a logged-out visitor">
+          <img src="images/LoggedInSample.jpg" alt="Showcase page with the photo upload option for logged-in users">
+        </div>
+        <p class="private-note">Source code is private (school project). Available on request.</p>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/projects/3</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>{
+  <span class="k">"id"</span>: <span class="n">3</span>,
+  <span class="k">"type"</span>: <span class="s">"Team project"</span>,
+  <span class="k">"stack"</span>: [<span class="s">"Node.js"</span>, <span class="s">"Express"</span>, <span class="s">"MySQL"</span>,
+            <span class="s">"TypeORM"</span>, <span class="s">"JWT"</span>, <span class="s">"Multer"</span>],
+  <span class="k">"my_role"</span>: <span class="s">"/showcase page + photo uploads"</span>,
+  <span class="k">"status"</span>: <span class="s">"complete"</span>
+}</pre>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT 4: HABITTRACKER ===================== -->
+    <section id="project-4" class="endpoint">
+      <div class="doc">
+        <p class="label">Project 4</p>
+        <h2>HabitTracker Android App</h2>
+        <div class="url"><span class="get">GET</span> /projects/4</div>
+
+        <h3>What it is</h3>
+        <p>An Android app for building daily habits. Users create habits, mark them complete, track streaks, and see their weekly progress.</p>
+
+        <h3>Process</h3>
+        <ul>
+          <li>Designed a SQLite database storing habits and completion records, including GPS coordinates.</li>
+          <li>Used Location Services and Geocoder to record and display where each habit was completed.</li>
+          <li>Taught myself ObjectAnimator to animate a circular progress bar.</li>
+        </ul>
+
+        <h3>Results &amp; Impact</h3>
+        <p>The finished app lets users create daily habits, check them off, and see their current streak and weekly progress, along with the place where each habit was completed. Designing the database taught me to plan how tables connect before writing any code: each completion record links back to its habit, which made streaks and weekly totals easy to calculate. ObjectAnimator wasn't covered in class, so I learned it on my own from the Android documentation and examples. That showed me I can pick up a new tool quickly when a project needs it.</p>
+
+        <h3>Evidence</h3>
+        <div class="evidence">
+          <img src="images/habitTrackerMenu.png" alt="HabitTracker main menu showing the habit list" class="phone">
+          <img src="images/habitTrackerPage.png" alt="HabitTracker habit detail page with progress and streak" class="phone">
+        </div>
+        <a class="btn" href="https://github.com/kevinobillo1998/HabitTracker" target="_blank">View code on GitHub</a>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+        <pre>curl https://kevinobillo1998.github.io/projects/4</pre>
+        <p class="code-label">Response <span class="ok">200 OK</span></p>
+<pre>{
+  <span class="k">"id"</span>: <span class="n">4</span>,
+  <span class="k">"type"</span>: <span class="s">"Solo project"</span>,
+  <span class="k">"platform"</span>: <span class="s">"Android"</span>,
+  <span class="k">"stack"</span>: [<span class="s">"Java"</span>, <span class="s">"SQLite"</span>,
+            <span class="s">"Location Services"</span>],
+  <span class="k">"self_taught"</span>: <span class="s">"ObjectAnimator"</span>,
+  <span class="k">"status"</span>: <span class="s">"complete"</span>
+}</pre>
+      </div>
+    </section>
+
+    <!-- ===================== POST /contact ===================== -->
+    <section id="contact" class="endpoint">
+      <div class="doc">
+        <p class="label">Contact</p>
+        <h2>Let's Connect</h2>
+        <p>I'm looking for IT and networking opportunities, and I'm open to software development roles too. I graduate in June 2027. Send a request anytime.</p>
+        <div class="url"><span class="post">POST</span> /contact</div>
+
+        <table class="fields">
+          <tr><td>email</td><td><a href="mailto:obillo5367@saskpolytech.ca">obillo5367@saskpolytech.ca</a></td></tr>
+          <tr><td>linkedin</td><td><a href="https://www.linkedin.com/in/kevin-obillo-7754b5398/" target="_blank">https://www.linkedin.com/in/kevin-obillo-7754b5398/</a></td></tr>
+          <tr><td>github</td><td><a href="https://github.com/kevinobillo1998" target="_blank">github.com/kevinobillo1998</a></td></tr>
+          <tr><td>location</td><td>Saskatoon, Saskatchewan</td></tr>
+        </table>
+        <a class="btn" href="mailto:obillo5367@saskpolytech.ca">Send me an email →</a>
+      </div>
+
+      <div class="code">
+        <p class="code-label">Request</p>
+<pre>curl -X POST https://kevinobillo1998.github.io/contact \
+  -d <span class="s">'{
+    "from": "you@company.com",
+    "message": "Let's talk!"
+  }'</span></pre>
+        <p class="code-label">Response <span class="ok">201 Created</span></p>
+<pre>{
+  <span class="k">"status"</span>: <span class="s">"received"</span>,
+  <span class="k">"reply_time"</span>: <span class="s">"within 24 hours"</span>
+}</pre>
+      </div>
+    </section>
+
+    <footer>© 2026 Kevin Obillo · Built with HTML &amp; CSS · Hosted on GitHub Pages</footer>
+  </main>
+
+</body>
+</html>
