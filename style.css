@@ -61,9 +61,7 @@ main { margin-left: 250px; }
 
 /* each section = left docs + right dark code panel */
 .endpoint {
-  display: grid; grid-template-columns: 1fr 1fr;
-  border-bottom: 1px solid var(--border);
-}
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(360px, 36%, 560px);
 .endpoint > div { min-width: 0; }   /* stops long code from stretching the page */
 .doc { padding: 56px 48px; max-width: 680px; }
 .code { background: var(--code-bg); padding: 56px 32px; color: #c1c9d2; }
